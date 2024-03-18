@@ -1,0 +1,23 @@
+name: Deploy www.bonilla.one
+
+# trigger workflow on push to main branch
+on:
+  push:
+    branches:
+      - main 
+
+# run deploy job to release new website version
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+
+      - name: Install SSH client
+        run: sudo apt-get install -y openssh-client
+
+      - name: Upload HTML files to web server
+        run: scp -r ./* ec2-user@www.bonilla.one:/usr/share/nginx/html
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
