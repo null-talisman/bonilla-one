@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+<title>Bonilla One Home</title>
+<style>
+.button {
+  background-color: hsl(308, 95%, 34%);
+  border: none;
+  color: white;
+  padding: 7px 16px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 12px;
+  margin: 2px 4px;
+  cursor: pointer;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}
+</style>
+</head>
+
+<body>
+
+<ul>
+    <li><a href="/app/home.html">Home</a></li>
+    <li><a href="/app/projects.html">Projects</a></li>
+    <li><a href="#/app/sports.html">Sports</a></li>
+    <li><a href="#/app/games.html">Games</a></li>
+    <li><a href="#/app/movies.html">Movies</a></li>
+    <li><a href="/app/about.html">About</a></li>
+</ul>
+
+<h3>Wow! Thanks for clicking the button!</h3>
+<!--click the button!-->
+<p>You've already gone this far, no sense in turning back now... </p>
+
+<form>
+    <label for="fname">First name:</label><br>
+    <input type="text" id="fname" name="fname"><br>
+    <label for="lname">Last name:</label><br>
+    <input type="text" id="lname" name="lname"><br>
+    <label for="email">Email Address:</label><br>
+    <input type="text" id="email" name="email">
+    <p>Will you be purchasing the Elden Ring: Shadows of the Erdtree DLC?</p>
+    <input type="radio" id="html" name="dlc_purchase" value="Yes">
+    <label for="dlc_yes">Yes</label><br>
+    <input type="radio" id="css" name="dlc_purchase" value="No">
+    <label for="dlc_no">No</label><br><br>    
+</form>
+
+<a href="/app/info.html" class="button">Submit</a>
+
+</body>
+
+</html>
