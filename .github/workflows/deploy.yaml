@@ -19,11 +19,11 @@ jobs:
 
       - name: Create ssh directory
         run: mkdir ~/.ssh
-        
+
       - name: Set up SSH key
         run: echo "$SSH_PRIVATE_KEY" > ~/.ssh/id_rsa && chmod 600 ~/.ssh/id_rsa
 
       - name: Upload HTML files to web server
-        run: scp -r ./* ec2-user@www.bonilla.one:/usr/share/nginx/html
+        run: scp -i ~/.ssh/id_rsa -r ./* ec2-user@www.bonilla.one:/usr/share/nginx/html
         env:
           SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
