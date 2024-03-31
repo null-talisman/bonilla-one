@@ -18,7 +18,7 @@ jobs:
         run: sudo apt-get install -y openssh-client
 
       - name: set up ssh key
-        run: $SSH_PRIVATE_KEY > key.pem
+        run: echo $SSH_PRIVATE_KEY > key.pem
         env:
           SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
 
