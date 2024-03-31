@@ -14,13 +14,11 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v2
 
-      - name: Install SSH client
-        run: sudo apt-get install -y openssh-client
-
-      - name: set up ssh key
-        run: echo $SSH_PRIVATE_KEY > key.pem
-        env:
-          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
-
-      - name: Upload HTML files to web server
-        run: scp -r -i key.pem ./* www.bonilla.one:/usr/share/nginx/html
+      - name: Execute remote SSH commands
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: www.bonilla.one
+          username: ec2-user
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          port: 22
+          script: scp
