@@ -17,6 +17,9 @@ jobs:
       - name: Install SSH client
         run: sudo apt-get install -y openssh-client
 
+      - name: Check Status
+        run: systemctl status sshd.service
+        
       - name: set up ssh key
         run: echo $SSH_PRIVATE_KEY > key.pem
         env:
