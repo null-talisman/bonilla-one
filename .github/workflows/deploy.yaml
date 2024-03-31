@@ -22,3 +22,5 @@ jobs:
           REMOTE_USER: ec2-user
           SCRIPT_AFTER: |
             echo "Hello"
+            pwd
+            cp *.html /usr/share/nginx/html
