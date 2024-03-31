@@ -17,19 +17,5 @@ jobs:
       - name: Install SSH client
         run: sudo apt-get install -y openssh-client
 
-      - name: Create ssh directory
-        run: mkdir ~/.ssh
-
-      - name: Set up SSH key
-        run: echo "$SSH_PRIVATE_KEY" > ~/.ssh/key.pem && chmod 600 ~/.ssh/key.pem
-        env:
-         SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
-
-      - name: debug-2
-        run: ls -l ~/.ssh
-
-      - name: test ssh
-        run: ssh -i ~/.ssh/key.pem ec2-user@www.bonilla.one
-
       - name: Upload HTML files to web server
-        run: scp -i ~/.ssh/key.pem -r ./* ec2-user@www.bonilla.one:/usr/share/nginx/html
+        run: scp -r -i ${{ secrets.SSH_PRIVATE_KEY }} ./* ec2-user@www.bonilla.one:/usr/share/nginx/html
