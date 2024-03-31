@@ -29,7 +29,7 @@ jobs:
         run: ls -l ~/.ssh
 
       - name: test ssh
-        run: ssh -i ~/.ssh/key.pem -r ec2-user@www.bonilla.one
+        run: ssh -i ~/.ssh/key.pem ec2-user@www.bonilla.one
 
       - name: Upload HTML files to web server
         run: scp -i ~/.ssh/key.pem -r ./* ec2-user@www.bonilla.one:/usr/share/nginx/html
