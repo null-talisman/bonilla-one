@@ -19,11 +19,11 @@ jobs:
 
       - name: Check Status
         run: systemctl status sshd.service
-        
+
       - name: set up ssh key
         run: echo $SSH_PRIVATE_KEY > key.pem
         env:
           SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
 
       - name: Upload HTML files to web server
-        run: scp -r -i key.pem ./* ec2-user@www.bonilla.one:/usr/share/nginx/html
+        run: scp -r -i key.pem ./* ec2-user@ec2-44-208-228-250.compute-1.amazonaws.com:/usr/share/nginx/html
