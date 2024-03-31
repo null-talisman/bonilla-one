@@ -25,11 +25,8 @@ jobs:
         env:
          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
 
-      - name: debug-1
-        run: scp
-
       - name: debug-2
         run: ls -l ~/.ssh
-        
+
       - name: Upload HTML files to web server
         run: scp -i ~/.ssh/key.pem -r ./* ec2-user@www.bonilla.one:/usr/share/nginx/html
