@@ -21,10 +21,9 @@ jobs:
         run: mkdir ~/.ssh
 
       - name: Set up SSH key
-        run: echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/key.pem && chmod 600 ~/.ssh/key.pem
-
-      - name: debug
-        run: ls -l
+        run: echo "$SSH_PRIVATE_KEY" > ~/.ssh/key.pem && chmod 600 ~/.ssh/key.pem
+        env:
+         SSH_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
 
       - name: Upload HTML files to web server
         run: scp -i ~/.ssh/key.pem -r ./* ec2-user@www.bonilla.one:/usr/share/nginx/html
