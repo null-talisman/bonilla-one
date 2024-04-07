@@ -40,6 +40,16 @@
       background-color: #333;
     }
 
+    .center_div {
+      border: 1px solid gray;
+      margin-left: auto;
+      margin-right: auto;
+      width: 90%;
+      background-color: #d0f0f6;
+      text-align: left;
+      padding: 8px;
+    }
+
     h2 {
       color: antiquewhite;
       text-align: center;
@@ -47,14 +57,8 @@
 
     p {
       color: bisque;
-      text-align: center;
+      text-align: left;
       font-size: 24sspx;
-    }
-
-    a {
-      color: bisque;
-      text-align: center;
-      font-size: 28sspx;
     }
 
     </style>
@@ -73,19 +77,20 @@
   </h2>
 
   <img src="maria.jpg" alt="A cool picture from my favorite video game" width="312" height="345">
-
-  <p>
-    Welcome to my personal website. I bought the bonilla.one domain back in 2023 and built this website
-    as a means to practice and improve my skills in full stack development, systems administration and infrastucture, 
-    CI/CD, observability and basically whatever else I find interesting. There's no particular end goal, but I'd like
-    to build out a bunch of features that you may see on a typical website or web app such as blogging, forms, 
-    authentication and forums, shopping, gaming, etc. The backend will use Go and consist of several microservices.
-    Eventually this will be deployed on a Kubernetes cluster in the cloud, and then migrated to on-prem.
-    <br />
-    I post the progress and write-ups for what I've done in this <a href="https://github.com/null-talisman/projects/tree/main/website">repo</a>
-    <br />
-    <a href="https://www.youtube.com/watch?v=a6bR-NnD_2w&t=492s">Enjoy your visit</a>
-  </p>
+  <div class="center_div">
+    <p>
+      Welcome to my personal website. I bought the bonilla.one domain back in 2023 and built this website
+      as a means to practice and improve my skills in full stack development, systems administration and infrastucture, 
+      CI/CD, observability and basically whatever else I find interesting. There's no particular end goal, but I'd like
+      to build out a bunch of features that you may see on a typical website or web app such as blogging, forms, 
+      authentication and forums, shopping, gaming, etc. The backend will use Go and consist of several microservices.
+      Eventually this will be deployed on a Kubernetes cluster in the cloud, and then migrated to on-prem.
+      <br />
+      I post the progress and write-ups for what I've done in this <a href="https://github.com/null-talisman/projects/tree/main/website">repo</a>
+      <br />
+      <a href="https://www.youtube.com/watch?v=a6bR-NnD_2w&t=492s">Enjoy your visit</a>
+    </p>
+  </div>
 </body>
 
 </html>
