@@ -3,85 +3,89 @@
 
 <head>
 
-<title>Bonilla One Home</title>
+  <title>Bonilla One Home</title>
 
-<style>
-img {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-}
+  <style>
+    img {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
 
-ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  overflow: hidden;
-  background-color: #333;
-}
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #333;
+    }
 
-li {
-  float: left;
-}
+    li {
+      float: left;
+    }
 
-li a {
-  display: block;
-  color: white;
-  text-align: center;
-  padding: 12px 24px;
-  text-decoration: none;
-}
+    li a {
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 12px 24px;
+      text-decoration: none;
+    }
 
-li a:hover {
-  background-color: #94118b;
-}
+    li a:hover {
+      background-color: #94118b;
+    }
 
-body {
-  background-color: #333;
-}
+    body {
+      background-color: #333;
+    }
 
-h2 {
-  color: antiquewhite;
-  text-align: center;
-}
+    h2 {
+      color: antiquewhite;
+      text-align: center;
+    }
 
-p {
-  color: bisque;
-  text-align: center;
-  font-size: 24sspx;
-}
+    p {
+      color: bisque;
+      text-align: center;
+      font-size: 24sspx;
+    }
 
-a {
-  color: bisque;
-  text-align: center;
-  font-size: 28sspx;
-}
+    a {
+      color: bisque;
+      text-align: center;
+      font-size: 28sspx;
+    }
 
-</style>
+    </style>
 
 </head>
 
 <body>
+  <ul>
+      <li><a class="active" href="#home">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="game_reviews.html">Game Reviews</a></li>
+      <li><a href="about.html">About</a></li>
+  </ul>
+  <h2>
+    Welcome to Bonilla.one</h2>
+  </h2>
 
-<ul>
-    <li><a class="active" href="#home">Home</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="game_reviews.html">Game Reviews</a></li>
-    <li><a href="about.html">About</a></li>
-</ul>
+  <img src="maria.jpg" alt="A cool picture from my favorite video game" width="312" height="345">
 
-<h2>
-  Welcome to the Boneyard</h2>
-</h2>
-
-<img src="maria.jpg" alt="A cool picture from my favorite video game" width="312" height="345">
-
-
-<p>
-  This is the home page of my site. <br />
-  <a href="https://www.youtube.com/watch?v=a6bR-NnD_2w&t=492s">Enjoy your visit</a>
-</p>
-
+  <p>
+    Welcome to my personal website. I bought the bonilla.one domain back in 2023 and built this website
+    as a means to practice and improve my skills in full stack development, systems administration and infrastucture, 
+    CI/CD, observability and basically whatever else I find interesting. There's no particular end goal, but I'd like
+    to build out a bunch of features that you may see on a typical website or web app such as blogging, forms, 
+    authentication and forums, shopping, gaming, etc. The backend will use Go and consist of several microservices.
+    Eventually this will be deployed on a Kubernetes cluster in the cloud, and then migrated to on-prem.
+    <br />
+    I post the progress and write-ups for what I've done in this <a href="https://github.com/null-talisman/projects/tree/main/website">repo</a>
+    <br />
+    <a href="https://www.youtube.com/watch?v=a6bR-NnD_2w&t=492s">Enjoy your visit</a>
+  </p>
 </body>
 
 </html>
