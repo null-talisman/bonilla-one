@@ -47,6 +47,16 @@ body {
   background-color: #ffffff;
 }
 
+input[type=text], select {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
 </style>
 </head>
 
@@ -64,10 +74,30 @@ body {
 </ul>
 
 <h3>Welcome to my projects directory</h3>
-<!--click the button!-->
+<!--do the thing!-->
 <p>Have you ever dreamed of clicking a button? Well now you can. </p>
 <a href="/app/info.html" class="button">Click Button!</a>
 
+<!--do the form!-->
+<br />
+<div>
+  <form action="/action_page.php">
+    <label for="fname">First Name</label>
+    <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+    <label for="lname">Last Name</label>
+    <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+    <label for="country">Country</label>
+    <select id="country" name="country">
+      <option value="australia">Australia</option>
+      <option value="canada">Canada</option>
+      <option value="usa">USA</option>
+    </select>
+  
+    <input type="submit" value="Submit">
+  </form>
+</div>
 
 <footer>
   <p>&copy; Built and Maintained by Tyler Bonilla. All rights reserved.</p>
