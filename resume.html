@@ -13,13 +13,19 @@
       background-color: #333;
     }
 
-    ul b {
-      list-style-type: none;
-      margin: 0;
-      padding: 0;
-      overflow: hidden;
+    .resume {
       background-color: white;
       border-color: #94118b;
+    }
+
+    .bottom_div {
+      border: 4px solid rgb(190, 18, 182);
+      margin-left: auto;
+      margin-right: auto;
+      width: 50%;
+      background-color: rgb(174, 174, 174);
+      text-align: left;
+      padding: 8px;
     }
 
     li {
@@ -52,6 +58,15 @@
     h3 {
       color: #94118b;
     }
+
+    .epic {
+      color: red
+    }
+
+    .yahoo {
+      color: purple;
+    }
+
 </style>
 
 <meta charset="UTF-8">
@@ -84,8 +99,7 @@
   <h3>Platform Engineer</h3>
   <p><em>Ketch</em><br>
   July ‘22 - Present</p>
-  <ul>
-    <b>
+  <ul class="resume">
       <li>Orchestrated AWS-based infrastructure leveraging EKS, EC2, Route53, Cert Manager, and IAM, optimizing performance and reliability.</li>
       <li>Spearheaded the deployment and maintenance of cloud infrastructure components through Terraform, facilitating seamless scalability.</li>
       <li>Led the implementation of Kubernetes monitoring solutions (Prometheus, Grafana, Loki) and developed custom alert enrichment tools, reducing MTTR by over 50%.</li>
@@ -93,13 +107,12 @@
       <li>Engineered CI/CD pipelines (GitHub Actions, Flux CI) to automate testing, security, and deployment processes, enhancing developer efficiency and self-service capabilities.</li>
       <li>Championed CostOps initiatives, achieving a ~15% reduction in monthly AWS expenditures through instance sharding and service optimizations.</li>
       <li>Proficient in troubleshooting application code written in Golang and Python.</li>
-    </b>
   </ul>
 
   <h3>DevOps Infrastructure Engineer</h3>
   <p><em>Epic</em><br>
   Mar ‘21 - June ‘22</p>
-  <ul>
+  <ul class="resume">
       <li>Managed internal hosting platforms (GitLab, Artifactory, Puppet Enterprise) and administered Kubernetes clusters (Rancher, Flux, Helm), ensuring optimal performance and reliability.</li>
       <li>Enhanced internal microservices (Golang, Python) through code and performance optimizations, driving efficiency and scalability.</li>
       <li>Implemented Kubernetes cluster policy management (Kyverno) and enforced best practices to maintain security and compliance standards.</li>
@@ -110,7 +123,7 @@
   <h3>Operations Engineer</h3>
   <p><em>Yahoo! (formerly Verizon Media)</em><br>
   Feb ‘20 - Mar ‘21</p>
-  <ul>
+  <ul class="resume">
       <li>Monitored and troubleshooted over 12,000 Red Hat Enterprise Linux 7 hosts for Verizon Media's web properties, ensuring high availability and performance.</li>
       <li>Developed automated tooling for Yahoo Mail properties using Python's Fabric library, significantly reducing alert closure time and enhancing operational efficiency.</li>
   </ul>
@@ -132,9 +145,13 @@
       Sep ‘19 - Sep ‘22</li>
   </ul>
 
-  <footer>
-    <p>&copy; Built and Maintained by Tyler Bonilla. All rights reserved.</p>
-  </footer>
+  <!-- Footer -->
+  <br />
+  <div class="bottom_div">
+    <footer>
+      <p>&copy; Built and Maintained by Tyler Bonilla. All rights reserved.</p>
+    </footer>
+  </div>
 
 </body>
 
