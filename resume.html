@@ -2,57 +2,124 @@
 <html lang="en-US">
 
 <head>
-<title>Bonilla One About</title>
+<title>Resume</title>
+
 <style>
-ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  overflow: hidden;
-  background-color: #333;
-}
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #333;
+    }
 
-li {
-  float: left;
-}
+    li {
+      float: left;
+    }
 
-li a {
-  display: block;
-  color: white;
-  text-align: center;
-  padding: 12px 24px;
-  text-decoration: none;
-  border: 2px;
-  border-color: #94118b;
-}
+    li a {
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 12px 24px;
+      text-decoration: none;
+      border: 2px;
+      border-color: #94118b;
+    }
 
-li a:hover {
-  background-color: #94118b;
-}
+    li a:hover {
+      background-color: #94118b;
+    }
 
-body {
-  background-color: #ffffff;
-}
+    body {
+      background-color: #ffffff;
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    h3 {
+      color: #666;
+    }
 </style>
+
 </head>
 
 <body>
+<!-- top menu bar-->
+  <ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="resume.html">Resume</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="forum.html">Forum</a></li>
+  </ul>
 
-<ul>
-  <li><a href="home.html">Home</a></li>
-  <li><a href="about.html">About</a></li>
-  <li><a href="blog.html">Blog</a></li>
-  <li><a href="resume.html">Resume</a></li>
-  <li><a href="projects.html">Projects</a></li>
-  <li><a href="forum.html">Forum</a></li>
-</ul>
+  <h2>Your Name</h2>
+  <p><strong>Contact Information:</strong> [Your Contact Information]</p>
+  <hr>
 
-<h1>About Me</h1>
-<p>My name is Tyler.</p>
+  <h3>Summary:</h3>
+  <p>Experienced Platform Engineer with a proven track record of architecting, implementing, and optimizing cloud-based infrastructure solutions. Proficient in AWS and Azure environments, specializing in Kubernetes administration, monitoring, and CI/CD pipeline development. Recognized for driving cost-saving initiatives, enhancing incident management practices, and streamlining developer workflows. Certified Kubernetes Administrator and CompTIA Security+ holder.</p>
+  <hr>
 
-<footer>
-  <p>&copy; Built and Maintained by Tyler Bonilla. All rights reserved.</p>
-</footer>
+  <h2>Experience:</h2>
+
+  <h3>Platform Engineer</h3>
+  <p><em>Ketch</em><br>
+  July ‘22 - Present</p>
+  <ul>
+      <li>Orchestrated AWS-based infrastructure leveraging EKS, EC2, Route53, Cert Manager, and IAM, optimizing performance and reliability.</li>
+      <li>Spearheaded the deployment and maintenance of cloud infrastructure components through Terraform, facilitating seamless scalability.</li>
+      <li>Led the implementation of Kubernetes monitoring solutions (Prometheus, Grafana, Loki) and developed custom alert enrichment tools, reducing MTTR by over 50%.</li>
+      <li>Pioneered incident management platforms and established best practices, ensuring rapid response and resolution of critical issues.</li>
+      <li>Engineered CI/CD pipelines (GitHub Actions, Flux CI) to automate testing, security, and deployment processes, enhancing developer efficiency and self-service capabilities.</li>
+      <li>Championed CostOps initiatives, achieving a ~15% reduction in monthly AWS expenditures through instance sharding and service optimizations.</li>
+      <li>Proficient in troubleshooting application code written in Golang and Python.</li>
+  </ul>
+
+  <h3>DevOps Infrastructure Engineer</h3>
+  <p><em>Epic</em><br>
+  Mar ‘21 - June ‘22</p>
+  <ul>
+      <li>Managed internal hosting platforms (GitLab, Artifactory, Puppet Enterprise) and administered Kubernetes clusters (Rancher, Flux, Helm), ensuring optimal performance and reliability.</li>
+      <li>Enhanced internal microservices (Golang, Python) through code and performance optimizations, driving efficiency and scalability.</li>
+      <li>Implemented Kubernetes cluster policy management (Kyverno) and enforced best practices to maintain security and compliance standards.</li>
+      <li>Conducted administration and troubleshooting of production servers (RHEL 7, Ubuntu 20.04) and developed code deployment pipelines (GitLab CI/CD).</li>
+      <li>Oversaw the management of the internal image registry (Docker, Artifactory), ensuring integrity and availability.</li>
+  </ul>
+
+  <h3>Operations Engineer</h3>
+  <p><em>Yahoo! (formerly Verizon Media)</em><br>
+  Feb ‘20 - Mar ‘21</p>
+  <ul>
+      <li>Monitored and troubleshooted over 12,000 Red Hat Enterprise Linux 7 hosts for Verizon Media's web properties, ensuring high availability and performance.</li>
+      <li>Developed automated tooling for Yahoo Mail properties using Python's Fabric library, significantly reducing alert closure time and enhancing operational efficiency.</li>
+  </ul>
+
+  <hr>
+
+  <h2>Education:</h2>
+  <p><strong>Bachelor of Science - BS, Computer Science, Minor in Mathematics</strong><br>
+  The College at Brockport - State University of New York<br>
+  Aug ‘15 - May ‘19</p>
+
+  <hr>
+
+  <h2>Certifications:</h2>
+  <ul>
+      <li><strong>Certified Kubernetes Administrator</strong><br>
+      Jul ‘21 - Present</li>
+      <li><strong>CompTIA Security+</strong><br>
+      Sep ‘19 - Sep ‘22</li>
+  </ul>
+
+  <footer>
+    <p>&copy; Built and Maintained by Tyler Bonilla. All rights reserved.</p>
+  </footer>
 
 </body>
 
